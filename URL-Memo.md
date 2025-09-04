@@ -1,5 +1,6 @@
-# 勉強に使っているURL (本当にお世話になっています。ありがとうございます)
-
+# 勉強に使っているURL
+### (本当にお世話になっています。ありがとうございます)  
+  
 ## Arduino公式  
 [Arduino公式](https://www.arduino.cc/)  
 
@@ -53,8 +54,10 @@
   
 [中学生のためのプログラミング講座 Arduino入門１ ー Arduinoとは](https://www.youtube.com/watch?v=XmTtJV8XFwM)  
   
+電子工作に使う道具や部材の説明、お作法など勉強になります。  
 [今日から始める電子工作 【【初めてのArduino】1.Arduinoとは｜ハンズオンで学ぶ初心者向け入門コース](https://www.youtube.com/watch?v=F1RlVllBwxk)  
   
+基本原理を面白く教えてくれるので、楽しいです。  
 [イチケン 【初心者向け電子工作】Arduino nanoを使ってLEDを点滅させる方法について解説します【Lチカ】](https://www.youtube.com/watch?v=dmU__4a2cfI)  
 
 ---
