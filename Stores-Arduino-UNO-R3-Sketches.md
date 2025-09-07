@@ -20,3 +20,4 @@
 ## sw_count  
 > sketch name = sw_count  
 > スイッチの状態（押されているかどうか）を表示する  
+> スイッチを押すとLEDが点滅するように改造し、Documentフォルダに回路図をのせた
