@@ -7,6 +7,9 @@
 ## Arduino Uno R3の仕様・機能  
 [Spiceman > Arduino > Arduinoの基礎知識](https://spiceman.jp/arduino-uno/)  
   
+## Arduinoシミュレーター  
+[Wokwi](https://wokwi.com/)  
+  
 ## 勉強に使っている本
 [福田和宏(著)これ1冊でできる！Arduinoではじめる電子工作 超入門 改訂第6版](https://www.amazon.co.jp/dp/4800713307?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2)
 > Part1　Arduinoとは
