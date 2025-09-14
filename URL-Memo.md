@@ -1,5 +1,4 @@
-# 勉強に使っているURL
-### (本当にお世話になっています。ありがとうございます)  
+# 勉強に使っているURL  
   
 ## Arduino公式  
 [Arduino公式](https://www.arduino.cc/)  
@@ -11,7 +10,8 @@
 部品を買わず、かつ、スケッチもブラウザでできるところが手軽で良いが、コンパイルに時間がかかりすぎる  
 [Wokwi](https://wokwi.com/)  
   
-## 勉強に使っている本
+## 勉強に使っている本  
+体系的に勉強できます  
 [福田和宏(著)これ1冊でできる！Arduinoではじめる電子工作 超入門 改訂第6版](https://www.amazon.co.jp/dp/4800713307?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2)
 > Part1　Arduinoとは
 > Part2　Arduinoとプログラム開発の準備
@@ -55,6 +55,7 @@
   
 ---  
 ## Youtube  
+## 本当にお世話になっています。ありがとうございます  
   
 [中学生のためのプログラミング講座 Arduino入門１ ー Arduinoとは](https://www.youtube.com/watch?v=XmTtJV8XFwM)  
   
