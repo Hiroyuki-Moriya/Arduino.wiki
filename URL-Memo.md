@@ -54,8 +54,10 @@
 > 25. 74HC595で数字を表示する
   
 ---  
-## Youtube  
-## 本当にお世話になっています。ありがとうございます  
+## YouTube (本当にお世話になっています。ありがとうございます)    
+  
+詳細な説明と最後の課題が勉強になって楽しいです。  
+[ツール・ラボ](https://www.youtube.com/@tool-lab)  
   
 [中学生のためのプログラミング講座 Arduino入門１ ー Arduinoとは](https://www.youtube.com/watch?v=XmTtJV8XFwM)  
   
@@ -64,11 +66,8 @@
   
 基本原理を面白く教えてくれるので、楽しいです。  
 [イチケン 【初心者向け電子工作】Arduino nanoを使ってLEDを点滅させる方法について解説します【Lチカ】](https://www.youtube.com/watch?v=dmU__4a2cfI)  
-
-詳細な説明と最後の課題が勉強になって楽しいです。  
-[ツール・ラボ](https://www.youtube.com/@tool-lab)  
   
-
+  
 ---
 ## コミュニティ    
 SunFounderのRaspberry Pi & Arduino & ESP32愛好者コミュニティ  
