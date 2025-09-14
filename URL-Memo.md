@@ -8,6 +8,7 @@
 [Spiceman > Arduino > Arduinoの基礎知識](https://spiceman.jp/arduino-uno/)  
   
 ## Arduinoシミュレーター  
+部品を買わず、かつ、スケッチもブラウザでできるところが手軽で良いが、コンパイルに時間がかかりすぎる  
 [Wokwi](https://wokwi.com/)  
   
 ## 勉強に使っている本
