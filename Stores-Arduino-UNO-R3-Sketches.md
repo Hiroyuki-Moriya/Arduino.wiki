@@ -25,13 +25,13 @@
 ## SW_LEDcontrol  
 > sketch name = SW_LEDcontor  
 > Switch押下でLED点滅しブザー鳴動する  
-> Documentフォルダに回路図をのせた
-> wokwiにソースと回路図を公開した
+> Documentフォルダに回路図をのせた  
+> wokwiにソースと回路図を公開した  
 > [wokwi SW_LEDcontrol](https://wokwi.com/projects/444502459393927169)  
 ---  
 ## UltrasonicDistanceSensor  
-// sketch name = UltrasonicDistanceSensor
-// 超音波センサー(HCSR04)でLED点滅しブザー鳴動する
-> Documentフォルダに回路図をのせた
-> wokwiにソースと回路図を公開した
+// sketch name = UltrasonicDistanceSensor  
+// 超音波センサー(HCSR04)でLED点滅しブザー鳴動する  
+> Documentフォルダに回路図をのせた  
+> wokwiにソースと回路図を公開した  
 > [wokwi UltrasonicDistanceSensor](https://wokwi.com/projects/444525648057852929)  
