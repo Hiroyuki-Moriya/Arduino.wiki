@@ -54,6 +54,18 @@
 > 25. 74HC595で数字を表示する
   
 ---  
+*  【Arduino入門編㉒】ArduinoでDCモーターを制御する。【L298Nデュアルモータードライバ】 | ぶらり＠web走り書き  
+  [ArduinoでDCモーターを制御](https://burariweb.info/electronic-work/arduino-learning/arduino-motor-driver-l298n.html)  
+  
+*  ArduinoでL293Dを使ってDCモーターをPWM駆動しました  
+  [L293Dを使ってDCモーターをPWM駆動](https://share.google/8ac0zmiaMpOK7JWZZ)  
+  ELEGOOの電源回路を使っている  
+  
+*  Arduinoデータロガーシールドを使ってデータを記録しました | Arduino 簡単電子工作の世界  
+  [データロガー](https://share.google/kVH1CcsaVzsLXoSz5)  
+  ログを書き出す  
+  
+---  
 ## YouTube (本当にお世話になっています。ありがとうございます)    
   
 詳細な説明と最後の課題が勉強になって楽しいです。  
