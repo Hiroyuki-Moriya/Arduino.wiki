@@ -35,3 +35,11 @@
 > Documentフォルダに回路図をのせた  
 > wokwiにソースと回路図を公開した  
 > [wokwi UltrasonicDistanceSensor](https://wokwi.com/projects/444525648057852929)  
+---  
+## variableResistor  
+> sketch name = variableResistor  
+> Outline:可変抵抗器の変化を読み取る  
+>>  V1.0 初期バージョン  
+>>  V1.1 シリアルプロット表示  
+>>  V2.0 LED点滅  
+---  
