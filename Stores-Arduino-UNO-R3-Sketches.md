@@ -40,6 +40,12 @@
 > sketch name = variableResistor  
 > Outline:可変抵抗器の変化を読み取る  
 >>  V1.0 初期バージョン  
+>>    [wokwi variableResistor(V1.0)](https://wokwi.com/projects/444698689954635777)  
 >>  V1.1 シリアルプロット表示  
 >>  V2.0 LED点滅  
+>>    [wokwi variableResistor(V2.0)](https://wokwi.com/projects/445497056848296961)  
 ---  
+## PhotoResistor  
+> sketch name = PhotoResistor  
+> Outline:明るさを検知する  
+> [wokwi PhotoResistor_v1.0](https://wokwi.com/projects/447025676648474625)  
