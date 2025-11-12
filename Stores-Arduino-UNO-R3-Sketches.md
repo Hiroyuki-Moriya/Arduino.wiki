@@ -1,5 +1,6 @@
 # Stores Arduino UNO R3 Sketches.  
 ### Arduino UNO R3の勉強で作成したスケッチ集の説明
+### そして 技術的ハイライト（Technical Highlights）
 ---  
 ## pinMode13  
 > sketch name = pinMode13  
@@ -16,6 +17,7 @@
 ## LED-BLINK  
 > sketch name = LED-BLINK  
 > PD10に接続したLEDを点滅させる  
+>> 自作関数 LED_blink をSetup関数前で型宣言だけして、ロジックは後方で定義。  
 ---  
 ## sw_count  
 > sketch name = sw_count  
@@ -28,6 +30,10 @@
 > Documentフォルダに回路図をのせた  
 > wokwiにソースと回路図を公開した  
 > [wokwi SW_LEDcontrol](https://wokwi.com/projects/444502459393927169)  
+>> 音程周波数定義ファイル"pitch.h"を作成  
+>> #define,const,switch文を使用  
+>> スイッチを押すまで待機のロジック  
+>> 一次元配列の使用  
 ---  
 ## UltrasonicDistanceSensor  
 > sketch name = UltrasonicDistanceSensor  
@@ -49,3 +55,7 @@
 > sketch name = PhotoResistor  
 > Outline:明るさを検知する  
 > [wokwi PhotoResistor_v1.0](https://wokwi.com/projects/447025676648474625)  
+---  
+## DC_Motor  
+> sketch name = DC_Motor  
+> Outline:直流モーターを制御する  
