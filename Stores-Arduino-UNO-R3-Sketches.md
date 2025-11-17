@@ -41,6 +41,12 @@
 > Documentフォルダに回路図をのせた  
 > wokwiにソースと回路図を公開した  
 > [wokwi UltrasonicDistanceSensor](https://wokwi.com/projects/444525648057852929)  
+>> ライブラリ導入 HCSR04 ultrasonic sensor  
+>> ヘッダーファイル読み込み #include <HCSR04.h>  
+>> 距離センサーオブジェクト生成 HCSR04 kyoriSensor(TRIG_PIN, ECHO_PIN);  
+>> 部品制御  float distance = kyoriSensor.dist();  
+>> シリアルプロッタ Teleplot導入  
+
 ---  
 ## variableResistor  
 > sketch name = variableResistor  
