@@ -72,3 +72,4 @@
 > sketch name = Servo_Motor  
 > Outline:サーボモーターを制御する  
 >> ライブラリ導入 Servo  
+>>  [wokwi Servo_Motor(V1.0)](https://wokwi.com/projects/448748148343610369)  
