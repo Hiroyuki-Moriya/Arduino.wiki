@@ -73,3 +73,11 @@
 > Outline:サーボモーターを制御する  
 >> ライブラリ導入 Servo  
 >>  [wokwi Servo_Motor(V1.0)](https://wokwi.com/projects/448748148343610369)  
+---  
+## Stepper_Motor  
+> sketch name = Stepper_Motor  
+> Outline:ステッパーモーター(ステッピングモーター)を制御する  
+> V1.0 ELEGOO社のスケッチをそのまま使用  
+> V2.0 参考資料2をもとにライブラリを使用しない方式に書き直した  
+>>  ライブラリ導入 Stepper  
+>>  switch caseとbreak文  
