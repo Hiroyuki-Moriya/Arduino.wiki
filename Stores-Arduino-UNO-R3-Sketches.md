@@ -67,3 +67,8 @@
 > Outline:直流モーターを制御する  
 >> V1.0 ELEGOO社のソースをほぼ転用  
 >> V2.0 完成版。回路やロジック見直しなど多数修正  
+---  
+## Servo_Motor  
+> sketch name = Servo_Motor  
+> Outline:サーボモーターを制御する  
+>> ライブラリ導入 Servo  
