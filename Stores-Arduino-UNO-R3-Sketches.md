@@ -81,3 +81,10 @@
 > V2.0 参考資料2をもとにライブラリを使用しない方式に書き直した  
 >>  ライブラリ導入 Stepper  
 >>  switch caseとbreak文  
+---  
+## TemperatureAndHumiditySensor
+> sketch name = TemperatureAndHumiditySensor
+> Outline:温度と湿度センサー SHT31-DIS用
+> V1.0 参考文献1のロジックをほぼそのまま作成
+>>  ライブラリ導入 adafruit/Adafruit SHT31 Library@^2.2.2
+>>  ビットシフトと結合
