@@ -88,3 +88,11 @@
 > V1.0 参考文献1のロジックをほぼそのまま作成  
 >>  ライブラリ導入 adafruit/Adafruit SHT31 Library@^2.2.2  
 >>  ビットシフトと結合  
+---  
+## TEMPandHUM_SENS  
+// sketch name = TEMPandHUM_SENS  
+// Outline:温度と湿度センサー DHT11用  
+// V1.0 ぶらりweb走り書きのソースを転用  
+// >>  ライブラリ導入 DHT sensor library  
+// >>   adafruit/DHT sensor library@^1.4.7  
+// >>  読み取り数値のチェック  
