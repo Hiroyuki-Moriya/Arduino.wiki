@@ -108,6 +108,5 @@
 // sketch name = LCD_Display  
 // Outline:液晶ディスプレイ(Liquid Crystal Display Module) LCD1602A用  
 // V1.0 dojinosukeさんのソースを使用  
-//      
 // >>  導入したライブラリ：LiquidCrystal  
 // >>  技術的トピックス：  
