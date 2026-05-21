@@ -96,8 +96,7 @@
 // >>  ライブラリ導入 DHT sensor library  
 // >>   adafruit/DHT sensor library@^1.4.7  
 // >>  読み取り数値のチェック  
-// ---------------------------  
-// Outline:温度と湿度センサー DHT11の値を液晶ディスプレイLCD1602に表示する  
+// **Outline:温度と湿度センサー DHT11の値を液晶ディスプレイLCD1602に表示する**  
 // V2.0 LCD_Displayのソースを併合  
 // >>  導入したライブラリ：DHT sensor library  
 // >>    adafruit/DHT sensor library@^1.4.7  
