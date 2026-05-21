@@ -90,22 +90,23 @@
 >>  ビットシフトと結合  
 ---  
 ## TEMPandHUM_SENS  
-// sketch name = TEMPandHUM_SENS  
-// Outline:温度と湿度センサー DHT11用  
-// V1.0 ぶらりweb走り書きのソースを転用  
-// >>  ライブラリ導入 DHT sensor library  
-// >>   adafruit/DHT sensor library@^1.4.7  
-// >>  読み取り数値のチェック  
-// **Outline:温度と湿度センサー DHT11の値を液晶ディスプレイLCD1602に表示する**  
-// V2.0 LCD_Displayのソースを併合  
-// >>  導入したライブラリ：DHT sensor library  
-// >>    adafruit/DHT sensor library@^1.4.7  
-// >>  導入したライブラリ：LiquidCrystal  
-// >>    arduino-libraries/LiquidCrystal@^1.0.7  
+> sketch name = TEMPandHUM_SENS  
+> Outline:温度と湿度センサー DHT11用  
+> V1.0 ぶらりweb走り書きのソースを転用  
+>>  ライブラリ導入 DHT sensor library  
+>>   adafruit/DHT sensor library@^1.4.7  
+>>  読み取り数値のチェック  
+***
+> **Outline:温度と湿度センサー DHT11の値を液晶ディスプレイLCD1602に表示する**  
+> V2.0 LCD_Displayのソースを併合  
+>>  導入したライブラリ：DHT sensor library  
+>>    adafruit/DHT sensor library@^1.4.7  
+>>  導入したライブラリ：LiquidCrystal  
+>>    arduino-libraries/LiquidCrystal@^1.0.7  
 ---  
 ## LCD_Display  
-// sketch name = LCD_Display  
-// Outline:液晶ディスプレイ(Liquid Crystal Display Module) LCD1602A用  
-// V1.0 dojinosukeさんのソースを使用  
-// >>  導入したライブラリ：LiquidCrystal  
-// >>  技術的トピックス：  
+> sketch name = LCD_Display  
+> Outline:液晶ディスプレイ(Liquid Crystal Display Module) LCD1602A用  
+> V1.0 dojinosukeさんのソースを使用  
+>>  導入したライブラリ：LiquidCrystal  
+>>  技術的トピックス：  
